@@ -10,3 +10,9 @@ shields:
     vendor: waveshare
     supported_features:
       - display
+
+  - name: st7789v_waveshare_240x320
+    full_name: Waveshare 240x320 2inch IPS LCD
+    vendor: waveshare
+    supported_features:
+      - display
